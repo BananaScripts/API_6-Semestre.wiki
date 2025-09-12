@@ -2,8 +2,8 @@
 
 # Sobre o Projeto do API - 5º Semestre de DSM
 
-<h1> Cliente: DomRock - [https://www.domrock.net/](https://www.domrock.net/) </h1>  
-<h1> Contato: (informar contato do cliente ou professor responsável) </h1>
+<h3> Cliente: DomRock - [https://www.domrock.net/](https://www.domrock.net/) </h3>  
+<h3> Contato: (informar contato do cliente ou professor responsável) </h3>
 
 <br/>
 

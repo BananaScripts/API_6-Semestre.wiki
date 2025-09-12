@@ -65,9 +65,8 @@ A branch main contém a versão mais estável e atualizada do projeto. Todas as 
 
 Todos os commits devem seguir um padrão para manter o histórico limpo, organizado e rastreável.
 
-### Formato:
-<Tipo> descrição da alteração (ref #) <br>
-Tipos:
+### 3.1-Formato:
+**_Tipo descrição da alteração (ref #)_** <br>
 | Tipo   | Uso                                         |
 |--------|---------------------------------------------|
 | Add    | Para adicionar uma nova funcionalidade      |
@@ -79,10 +78,10 @@ Tipos:
 
 
 Exemplos:
-Add componente de cadastro de usuário (ref #PSSF-1)
-Fix erro na validação de email (ref #PSSF-1)
-Refactor função de importação de CSV (ref #PSSF-1)
-Sempre referencie o número da task no final com (ref #<Identificador-da-Task>)
+* Add componente de cadastro de usuário (ref #PSSF-1) 
+* Fix erro na validação de email (ref #PSSF-1)
+* Refactor função de importação de CSV (ref #PSSF-1)
+* Sempre referencie o número da task no final com (ref #<Identificador-da-Task>)
 
 ## 4 - Criação de Pull Request
 Após finalizar o desenvolvimento da task, crie um Pull Request (PR) da sua branch de task para a branch development.

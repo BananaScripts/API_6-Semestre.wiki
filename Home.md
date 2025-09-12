@@ -7,12 +7,12 @@
 
 <br/>
 
-## 📌 Definição do Projeto
+## 1 Definição do Projeto
 
-### 🔹 Desafio
+### 1.1 Desafio
 Desenvolvimento de uma Plataforma Web/Móvel para **Ingestão, Processamento e Análise de Dados de Clientes**, com **chatbot baseado em LLM** e **geração automática de relatórios executivos**.
 
-### 🔹 Descrição
+### 1.2 Descrição
 Empresas que trabalham com clientes de grande porte e processos altamente customizados, como no caso de usinas siderúrgicas, lidam diariamente com grandes volumes de dados de **vendas, estoque e movimentações**.  
 Esses dados geralmente são extraídos em **planilhas CSV**, mas sua análise manual gera atrasos, inconsistências e falta de padronização.
 
@@ -29,9 +29,9 @@ Com isso, o sistema **reduzirá gargalos operacionais**, **agilizará análises*
 
 <br/>
 
-## ✅ Requisitos
+## 2 Requisitos
 
-### Requisitos Funcionais
+### 2.1 Requisitos Funcionais
 1. Permitir a importação de arquivos CSV com dados de vendas e estoque  
 2. Tratar, normalizar e armazenar os dados em banco relacional (SQL) integrado à nuvem (AWS S3)  
 3. Implementar autenticação de usuários (login/senha com tokens de segurança)  
@@ -41,7 +41,7 @@ Com isso, o sistema **reduzirá gargalos operacionais**, **agilizará análises*
 7. Enviar relatórios também por e-mail  
 8. Garantir que as interfaces sejam responsivas (web + mobile)  
 
-### Requisitos Não Funcionais
+### 2.2 Requisitos Não Funcionais
 1. Utilizar **React (web) e design responsivo mobile-first** para as interfaces  
 2. Implementar a persistência de dados em banco SQL integrado à AWS  
 3. Garantir **autenticação segura** com tokens (JWT)  

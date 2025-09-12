@@ -2,8 +2,8 @@
 
 # Sobre o Projeto do API - 5º Semestre de DSM
 
-#### Cliente: DomRock - [https://www.domrock.net/](https://www.domrock.net/)  
-#### Contato: (informar contato do cliente ou professor responsável)
+# Cliente: DomRock - [https://www.domrock.net/](https://www.domrock.net/)  
+# Contato: (informar contato do cliente ou professor responsável)
 
 <br/>
 

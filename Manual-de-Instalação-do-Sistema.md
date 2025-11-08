@@ -1,5 +1,3 @@
-# Manual de Instalação do Sistema
-
 Nessa página se encontra o manual de como rodar o Banco de dados, BackEnd e FrontEnd do projeto.
 
 # Banco de dados
